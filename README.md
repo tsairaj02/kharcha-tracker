@@ -2,7 +2,7 @@
 
 A small personal expense tracker: add an expense from a web page, save it in MongoDB, and get today's total by email. Built for learning automation, at zero cost.
 
-**Status:** Phase 3 complete (validation and tests).
+**Status:** Phase 4 complete (web page).
 
 ## Why this project
 
@@ -14,7 +14,7 @@ It started as a Google Form + Sheet + Apps Script prototype. It is being rebuilt
 
 - [x] Add and list expenses
 - [x] Input validation and tests
-- [ ] Web page
+- [x] Web page
 - [ ] Email alert with today's total
 - [ ] Edit, delete and category summary
 - [ ] Budget warning and daily summary
