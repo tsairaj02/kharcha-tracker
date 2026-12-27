@@ -1,0 +1,28 @@
+{
+  "name": "kharcha-tracker",
+  "version": "1.0.0",
+  "description": "A small personal expense tracker: add an expense from a web page, save it in MongoDB, and get today's total by email. Built for learning automation, at zero cost.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tsairaj02/kharcha-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/tsairaj02/kharcha-tracker/issues"
+  },
+  "homepage": "https://github.com/tsairaj02/kharcha-tracker#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

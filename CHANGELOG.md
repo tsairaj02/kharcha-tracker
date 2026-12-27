@@ -1,4 +1,6 @@
 # Changelog
 
 ## 2026-12-27
+
 - Added README, architecture, workflow, changelog and environment template
+- Added Express server with /health endpoint
