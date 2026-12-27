@@ -8,3 +8,6 @@
 - Added input validation and unit tests
 - Added web page to add and list expenses
 - Added email alert with today's total
+- Added edit, delete and category summary
+- Added budget warning and daily summary
+- Added API key, rate limit, error handling and GitHub Actions tests

@@ -1,46 +1,40 @@
 # Kharcha Tracker
 
-A small personal expense tracker: add an expense from a web page, save it in MongoDB, and get today's total by email. Built for learning automation, at zero cost.
+A personal expense tracker: add expenses from a web page, save them in MongoDB, and get totals by email.
 
-**Status:** Phase 5 complete (email alert).
+**Status:** Features complete, runs locally.
 
-## Why this project
+## Features
 
-Daily expenses are easy to forget. This app records them and reports the total automatically.
-
-It started as a Google Form + Sheet + Apps Script prototype. It is being rebuilt with our own code to learn APIs, databases, testing and Git workflow.
-
-## Planned features
-
-- [x] Add and list expenses
+- [x] Add, list, edit and delete expenses
 - [x] Input validation and tests
 - [x] Web page
-- [x] Email alert with today's total
-- [ ] Edit, delete and category summary
-- [ ] Budget warning and daily summary
-- [ ] Security, CI and deployment
-
-## Tech stack
-
-| Part     | Tool                                   |
-| -------- | -------------------------------------- |
-| Frontend | HTML, CSS, JavaScript                  |
-| Backend  | Node.js, Express                       |
-| Database | MongoDB Atlas (free cluster), Mongoose |
-| Email    | Nodemailer with a Gmail App Password   |
+- [x] Email alert, category summary, budget warning, daily summary
+- [x] API key, rate limit, CI
+- [ ] Online deployment
 
 ## Setup
 
 1. `npm install`
-2. Copy `.env.example` to `.env` and set `MONGODB_URI`, `GMAIL_USER` and `GMAIL_APP_PASSWORD`
+2. Copy `.env.example` to `.env` and fill in the values
 3. `npm start`
-4. Open http://localhost:3000/health
+4. Open http://localhost:3000 and enter your API key
 
-Never commit `.env`.
-Run tests with `npm test`.
+Run tests with `npm test`. Never commit `.env`.
+
+## Settings
+
+| Name                           | Meaning                                               |
+| ------------------------------ | ----------------------------------------------------- |
+| MONGODB_URI                    | Atlas connection string                               |
+| API_KEY                        | Long random secret for the API                        |
+| GMAIL_USER, GMAIL_APP_PASSWORD | Email sending                                         |
+| DAILY_BUDGET                   | Warning limit in rupees, empty to turn off            |
+| ALERT_MODE                     | `instant` (every entry) or `daily` (only over budget) |
+| SUMMARY_TIME                   | Daily email time in India, HH:MM, empty to turn off   |
 
 ## Documents
 
-- [Architecture](docs/ARCHITECTURE.md): design, API, data model, edge cases, limitations
-- [Workflow](docs/WORKFLOW.md): branches, commits, pull requests
-- [Changelog](CHANGELOG.md): what changed and when
+- [Architecture](docs/ARCHITECTURE.md)
+- [Workflow](docs/WORKFLOW.md)
+- [Changelog](CHANGELOG.md)

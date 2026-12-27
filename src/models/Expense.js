@@ -1,10 +1,6 @@
 import mongoose from "mongoose";
 import { randomUUID } from "node:crypto";
-
-const todayIST = () =>
-  new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(
-    new Date(),
-  );
+import { todayIST } from "../services/date.js";
 
 const expenseSchema = new mongoose.Schema(
   {
@@ -15,7 +11,7 @@ const expenseSchema = new mongoose.Schema(
       enum: ["Food", "Travel", "Shopping", "Bills", "Other"],
     },
     note: { type: String, maxlength: 200, default: "" },
-    spentOn: { type: String, default: todayIST },
+    spentOn: { type: String, default: () => todayIST() },
     requestId: { type: String, unique: true, default: () => randomUUID() },
   },
   { timestamps: true },

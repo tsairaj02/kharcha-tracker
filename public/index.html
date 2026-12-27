@@ -13,17 +13,32 @@
       }
       input,
       select,
-      button {
+      form button {
         width: 100%;
         box-sizing: border-box;
         padding: 12px;
         margin-bottom: 10px;
         font-size: 16px;
       }
+      li {
+        margin-bottom: 8px;
+      }
+      li button {
+        margin-left: 6px;
+      }
+      #summary {
+        white-space: pre-line;
+        font-weight: bold;
+      }
     </style>
   </head>
   <body>
     <h1>Kharcha Tracker</h1>
+    <input
+      id="key"
+      type="password"
+      placeholder="API key (ek baar daalo, phir Enter)"
+    />
     <form id="form">
       <input
         id="amount"
@@ -45,6 +60,7 @@
       <button id="save">Save</button>
     </form>
     <p id="message"></p>
+    <p id="summary"></p>
     <ul id="list"></ul>
     <script src="app.js"></script>
   </body>
