@@ -7,3 +7,4 @@
 - Added MongoDB connection, Expense model, and add/list API
 - Added input validation and unit tests
 - Added web page to add and list expenses
+- Added email alert with today's total

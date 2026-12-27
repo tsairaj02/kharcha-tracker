@@ -2,7 +2,7 @@
 
 A small personal expense tracker: add an expense from a web page, save it in MongoDB, and get today's total by email. Built for learning automation, at zero cost.
 
-**Status:** Phase 4 complete (web page).
+**Status:** Phase 5 complete (email alert).
 
 ## Why this project
 
@@ -15,7 +15,7 @@ It started as a Google Form + Sheet + Apps Script prototype. It is being rebuilt
 - [x] Add and list expenses
 - [x] Input validation and tests
 - [x] Web page
-- [ ] Email alert with today's total
+- [x] Email alert with today's total
 - [ ] Edit, delete and category summary
 - [ ] Budget warning and daily summary
 - [ ] Security, CI and deployment
@@ -32,7 +32,7 @@ It started as a Google Form + Sheet + Apps Script prototype. It is being rebuilt
 ## Setup
 
 1. `npm install`
-2. Copy `.env.example` to `.env` and set `MONGODB_URI`
+2. Copy `.env.example` to `.env` and set `MONGODB_URI`, `GMAIL_USER` and `GMAIL_APP_PASSWORD`
 3. `npm start`
 4. Open http://localhost:3000/health
 
