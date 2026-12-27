@@ -5,3 +5,4 @@
 - Added README, architecture, workflow, changelog and environment template
 - Added Express server with /health endpoint
 - Added MongoDB connection, Expense model, and add/list API
+- Added input validation and unit tests
